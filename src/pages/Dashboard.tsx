@@ -104,6 +104,13 @@ export default function Dashboard() {
             </div>
           </div>
         ) : null}
+        <div className="hero-photo" aria-hidden="true">
+          <img src="/images/gym-weights.jpg" alt="" loading="lazy" />
+          <div className="hero-photo-badge">
+            <Icon name="dumbbell" size={14} />
+            Kaustav Fitness
+          </div>
+        </div>
       </section>
 
       <div className="stat-grid">

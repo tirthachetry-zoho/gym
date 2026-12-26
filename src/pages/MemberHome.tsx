@@ -104,6 +104,14 @@ export default function MemberHome() {
         }
       />
 
+      <div className="page-photo-banner" aria-hidden="true">
+        <img src="/images/gym-training.jpg" alt="" loading="lazy" />
+        <div className="page-photo-banner-overlay">
+          <span>Train. Track. Improve.</span>
+          <strong>Your fitness journey at Kaustav Fitness</strong>
+        </div>
+      </div>
+
       <div className="member-home-grid">
         <section className="card card-pad balance-card" aria-label="Fees summary">
           <div className="balance-head">

@@ -117,29 +117,50 @@ export default function LoginPage() {
               <span className="feature-dot" aria-hidden="true" />
               {t('Made for Indian gyms')}
             </div>
+          </div>
 
-            <h1 className="login-h1">
-              {t('One khata for')}
-              <br />
-              {t('your whole gym.')}
-            </h1>
-            <p className="login-lead">
-              {t(
-                'Fees, attendance, reminders, receipts and reports — in one simple app your front desk can run on any phone.',
-              )}
-            </p>
-
-            <div className="feature-grid">
-              {FEATURES.map((feature) => (
-                <div className="feature-card" key={feature.title}>
-                  <span className="feature-icon">
-                    <Icon name={feature.icon} size={17} />
-                  </span>
-                  <div className="feature-title">{t(feature.title)}</div>
-                  <div className="feature-text">{t(feature.text)}</div>
-                </div>
-              ))}
+          <div className="login-photo-hero" aria-label="Kaustav Fitness gym">
+            <img className="login-photo-hero-img" src="/images/gym-hero.jpg" alt="Modern gym training floor with equipment" loading="eager" />
+            <div className="login-photo-hero-overlay">
+              <span className="login-photo-kicker">Kaustav Fitness</span>
+              <h1 className="login-h1">
+                {t('One khata for')}
+                <br />
+                {t('your whole gym.')}
+              </h1>
+              <p className="login-lead login-lead-on-photo">
+                {t(
+                  'Fees, attendance, reminders, receipts and reports — in one simple app your front desk can run on any phone.',
+                )}
+              </p>
             </div>
+          </div>
+
+          <div className="login-photo-strip" aria-label="Gym photos">
+            <figure className="login-photo-tile">
+              <img src="/images/gym-weights.jpg" alt="Strength training with weights" loading="lazy" />
+              <figcaption>Strength</figcaption>
+            </figure>
+            <figure className="login-photo-tile">
+              <img src="/images/gym-training.jpg" alt="Personal training session" loading="lazy" />
+              <figcaption>Training</figcaption>
+            </figure>
+            <figure className="login-photo-tile">
+              <img src="/images/gym-cardio.jpg" alt="Cardio and gym floor" loading="lazy" />
+              <figcaption>Cardio</figcaption>
+            </figure>
+          </div>
+
+          <div className="feature-grid">
+            {FEATURES.map((feature) => (
+              <div className="feature-card" key={feature.title}>
+                <span className="feature-icon">
+                  <Icon name={feature.icon} size={17} />
+                </span>
+                <div className="feature-title">{t(feature.title)}</div>
+                <div className="feature-text">{t(feature.text)}</div>
+              </div>
+            ))}
           </div>
 
           <div className="khata-card">
