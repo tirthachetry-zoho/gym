@@ -1,0 +1,27 @@
+// Amplify Gen 3 app configuration for Kaustav Fitness.
+// Deploy from this directory (region ap-south-1):
+//   aws amplifygen3 deploy --region ap-south-1               (preview)
+//   aws amplifygen3 deploy -e production --region ap-south-1 (production, after approval)
+{
+  "name": "kaustav-fitness",
+  "deploy": {
+    "install": "npm ci",
+    "build": "npm run build",
+    "output_directory": "dist"
+  },
+  "spa_fallback": "/index.html",
+  "backend": {
+    "database": {
+      "maxBackendCapacityUnits": 1,
+      "backupRetentionDays": 1
+    },
+    "auth": {
+      "appName": "Kaustav Fitness",
+      "emailAndPassword": {
+        "enabled": true,
+        "minPasswordLength": 8,
+        "requireEmailVerification": false
+      }
+    }
+  }
+}

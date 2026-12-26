@@ -1,0 +1,40 @@
+{
+  "id": "/",
+  "name": "Kaustav Fitness",
+  "short_name": "Kaustav Fit",
+  "description": "Gym khata for Kaustav Fitness: members, fees, UPI receipts, check-ins, enquiries, plans, workouts, diet charts and reports.",
+  "lang": "en-IN",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#14432f",
+  "background_color": "#f4efe4",
+  "categories": ["health", "fitness", "business", "productivity"],
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    {
+      "name": "Dashboard",
+      "short_name": "Dashboard",
+      "description": "Open the gym dashboard",
+      "url": "/app"
+    },
+    {
+      "name": "Collect fee",
+      "short_name": "Collect fee",
+      "description": "Record a fee payment",
+      "url": "/app/payments?collect=1"
+    },
+    {
+      "name": "Check-ins",
+      "short_name": "Check-ins",
+      "description": "Mark today's attendance",
+      "url": "/app/checkins"
+    }
+  ]
+}

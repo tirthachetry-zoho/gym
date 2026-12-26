@@ -1,0 +1,30 @@
+{
+  "name": "kaustav-fitness",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "description": "Kaustav Fitness - gym khata and member app for gyms in Assam (fees, attendance, reminders, receipts, reports)",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "icons": "python3 scripts/generate_icons.py"
+  },
+  "dependencies": {
+    "@aws-amplifygen3/backend-client-js": "^1.0.0",
+    "qrcode": "^1.5.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/qrcode": "^1.5.6",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}

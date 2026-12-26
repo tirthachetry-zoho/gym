@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.amplify/
+.secrets/
+amplify.local.json
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+coverage/

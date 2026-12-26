@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Kaustav Fitness">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14432F"/>
+      <stop offset="1" stop-color="#1D5B41"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="url(#bg)"/>
+  <rect x="11" y="11" width="42" height="42" rx="10" fill="#F2B33D"/>
+  <g fill="#14432F" transform="translate(11 11) scale(0.65625)">
+    <rect x="11.0" y="22.5" width="5.5" height="19.0" rx="2.7"/>
+    <rect x="17.0" y="17.5" width="7.5" height="29.0" rx="3.6"/>
+    <rect x="39.5" y="17.5" width="7.5" height="29.0" rx="3.6"/>
+    <rect x="47.5" y="22.5" width="5.5" height="19.0" rx="2.7"/>
+    <rect x="22.5" y="28.0" width="19.0" height="8.0" rx="4.0"/>
+  </g>
+</svg>
