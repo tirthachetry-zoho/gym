@@ -3379,11 +3379,22 @@ input[type="radio"] {
   .quick-grid,
   .hero-card,
   .member-home-hero,
+  .member-home-grid,
+  .checkin-layout,
+  .expense-layout,
+  .settings-layout,
+  .fitness-layout,
+  .feature-grid,
+  .khata-grid,
+  .balance-split,
+  .progress-mini-grid,
+  .stat-grid-3,
   .plan-card {
     grid-template-columns: 1fr;
   }
 
-  .stats-grid {
+  .stats-grid,
+  .stat-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 10px;
   }
@@ -3482,10 +3493,51 @@ input[type="radio"] {
   .login-brand {
     margin-bottom: 18px;
   }
+
+  .week-list li {
+    grid-template-columns: 64px 1fr 28px;
+    gap: 8px;
+  }
+
+  .week-list li > :last-child {
+    grid-column: 1 / -1;
+  }
+
+  .detail-grid > div {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .detail-grid dd {
+    text-align: left;
+  }
+
+  .balance-head,
+  .balance-foot,
+  .plan-summary-foot,
+  .fitness-member-head {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .chart-legend {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .settings-layout,
+  .expense-layout {
+    gap: 14px;
+  }
+
+  .table-card {
+    overflow: hidden;
+  }
 }
 
 @media (max-width: 560px) {
-  .stats-grid {
+  .stats-grid,
+  .stat-grid {
     grid-template-columns: 1fr;
   }
 
@@ -3495,6 +3547,15 @@ input[type="radio"] {
 
   .page-actions .btn {
     flex: 1;
+  }
+
+  .quick-grid {
+    flex-direction: column;
+  }
+
+  .quick-btn {
+    width: 100%;
+    justify-content: center;
   }
 
   .topbar-title {
