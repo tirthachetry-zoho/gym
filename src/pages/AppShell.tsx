@@ -168,7 +168,7 @@ export default function AppShell() {
             {user.demo ? <span className="badge badge-amber topbar-badge">Demo</span> : null}
             <button type="button" className="lang-pill" onClick={() => setLang(lang === 'en' ? 'hi' : 'en')}>
               <Icon name="languages" size={15} />
-              {lang === 'en' ? 'English' : 'हिन्दी'}
+              <span className="lang-pill-label">{lang === 'en' ? 'English' : 'हिन्दी'}</span>
             </button>
             <button
               type="button"
