@@ -3317,14 +3317,18 @@ input[type="radio"] {
   }
 
   .sidebar {
-    transform: translateX(-100%);
+    transform: translateX(-105%);
     width: min(300px, calc(100vw - 24px));
     box-shadow: none;
+    visibility: hidden;
+    pointer-events: none;
   }
 
   .sidebar.sidebar-open {
     transform: translateX(0);
     box-shadow: var(--shadow);
+    visibility: visible;
+    pointer-events: auto;
   }
 
   .main {
